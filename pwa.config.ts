@@ -6,7 +6,7 @@ export default defineConfig({
     id: '/',
     name: 'ALL IN 1 NEWS',
     short_name: 'ALL IN 1 NEWS',
-    description: 'Latest Hindi, Gujarati and English News - ALL IN 1 NEWS',
+    description: ALL IN 1 NEWS - Latest Hindi, Gujarati and English News
     dir: 'auto',
     lang: 'hi-IN',
     background_color: '#ffffff',
